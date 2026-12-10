@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ModelFlow – download</title>
+<meta name="claude:search" content="Download page for ModelFlow, a small 3D creation app for Windows. A dark hero with a glowing preview window, a Download button, feature cards (shapes, transform handles, cut, flatten, render, export) and three install steps. Resembles a Blender or Roblox Studio product page.">
+<style>
+:root{color-scheme:dark;--bg:#0c0e14;--card:#151824;--line:#252a3a;--mut:#98a0b5;--acc:#6d4aff;--cy:#5ad1e6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:#e9ebf3;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 20% 0%,#2a1d6b66,transparent),radial-gradient(50% 45% at 90% 10%,#0f5a6b55,transparent)}
+nav{max-width:1080px;margin:0 auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700;font-size:20px;letter-spacing:-.01em}.logo b{color:var(--cy)}
+nav a{color:var(--mut);text-decoration:none;font-size:15px}
+.hero{max-width:1080px;margin:0 auto;padding:56px 24px 20px;text-align:center}
+.pill{display:inline-block;padding:5px 14px;border:1px solid var(--line);border-radius:99px;color:var(--mut);font-size:13px;background:#ffffff08}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.05;margin:20px 0 16px;letter-spacing:-.03em}
+h1 em{font-style:normal;background:linear-gradient(90deg,#8d72ff,var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:600px;margin:0 auto 30px;font-size:19px;color:var(--mut)}
+.cta{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:600;font-size:17px;color:#fff;border:0;border-radius:14px;padding:16px 30px;cursor:pointer;background:linear-gradient(135deg,#7b5cff,#5a38f0);box-shadow:0 10px 40px #6d4aff66,inset 0 1px #ffffff40;transition:transform .15s,box-shadow .15s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 14px 48px #6d4aff99,inset 0 1px #ffffff40}
+a.cta{text-decoration:none}.alt{margin-top:6px;font-size:14px}.alt a{color:#8d72ff}
+.cta svg{width:20px;height:20px}
+.meta{margin-top:14px;color:var(--mut);font-size:14px}#msg{min-height:24px;margin-top:8px;color:var(--cy);font-size:15px}
+.shot{max-width:980px;margin:36px auto 0;padding:0 24px}
+.win{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#11131b;box-shadow:0 40px 120px #000a,0 0 80px #6d4aff30}
+.bar{display:flex;gap:7px;padding:12px 16px;background:#171a26;border-bottom:1px solid var(--line)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#3a3f55}
+.win img{display:block;width:100%}
+section{max-width:1080px;margin:0 auto;padding:84px 24px 0}
+h2{font-size:32px;letter-spacing:-.02em;margin:0 0 8px;text-align:center}
+.sub{text-align:center;color:var(--mut);margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;margin-bottom:14px;background:linear-gradient(135deg,#6d4aff33,#5ad1e622);border:1px solid #6d4aff55}
+.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--mut);font-size:15px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.step{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 22px 70px;position:relative}
+.step:before{content:counter(s);position:absolute;left:20px;top:20px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--acc)}
+.step p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.note{margin:36px auto 0;max-width:720px;text-align:center;color:var(--mut);font-size:14px;padding:16px 20px;border:1px dashed var(--line);border-radius:12px}
+footer{text-align:center;color:#6a7188;font-size:13px;padding:60px 24px 48px}
+</style></head><body>
+<nav><div class="logo">Model<b>Flow</b></div><a href="#features">Features</a></nav>
+<header class="hero">
+  <span class="pill">Version 0.1 · for Windows</span>
+  <h1>Make 3D things.<br><em>Without the headache.</em></h1>
+  <p class="lead">Build shapes, cut them in two, flatten them and render a picture. A simple window made for beginners.</p>
+  <a class="cta" id="dl" href="https://github.com/aarav123453/modelflow/releases/latest/download/ModelFlow-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>Download for Windows</a>
+  <div class="meta">Windows 10/11 · 64-bit · 14 MB installer</div>
+  <div class="alt"><a href="https://github.com/aarav123453/modelflow/releases/latest">All downloads on GitHub</a></div>
+</header>
+<div class="shot"><div class="win"><div class="bar"><i></i><i></i><i></i></div><img src="preview.png" alt="ModelFlow showing a doughnut, a flattened disc and a cube cut in two"></div></div>
+<section id="features">
+  <h2>Everything you need to start</h2><p class="sub">Simple like Roblox Studio, precise like Blender.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">◆</div><h3>Seven shapes</h3><p>Cube, sphere, cylinder, cone, torus, plane and pyramid. Press 1 to 7.</p></div>
+    <div class="card"><div class="ic">✥</div><h3>Move, turn, scale</h3><p>Drag handles, snap to steps, or type exact numbers.</p></div>
+    <div class="card"><div class="ic">✂</div><h3>Cut anything</h3><p>Drag a knife line through a shape. You get two solid pieces.</p></div>
+    <div class="card"><div class="ic">▬</div><h3>Flatten</h3><p>Squash a shape into a thin sheet with one click.</p></div>
+    <div class="card"><div class="ic">☀</div><h3>Look and render</h3><p>Colours, shine, glow, sun and sky. Save a picture with F12.</p></div>
+    <div class="card"><div class="ic">⎘</div><h3>Save and export</h3><p>Undo everything. Save .mflow, export OBJ and STL.</p></div>
+  </div>
+</section>
+<section>
+  <h2>Install in a minute</h2><p class="sub">No installer, nothing to set up.</p>
+  <div class="steps">
+    <div class="step"><b>Download</b><p>Press the button. You get ModelFlow-Setup.exe from GitHub.</p></div>
+    <div class="step"><b>Run the setup</b><p>If Windows says "protected your PC", choose More info, then Run anyway. The app is not code-signed yet.</p></div>
+    <div class="step"><b>Press Yes</b><p>It installs ModelFlow with a Start menu entry. No admin rights needed.</p></div>
+  </div>
+  <p class="note">This page opens in any browser, but ModelFlow is a Windows program, not a web app. Mac and Linux versions do not exist yet.</p>
+</section>
+<footer>ModelFlow 0.1</footer>
+</body></html>
