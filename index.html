@@ -26,7 +26,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#8d72ff,var(--cy));-web
 .lead{max-width:600px;margin:0 auto 30px;font-size:19px;color:var(--mut)}
 .cta{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:600;font-size:17px;color:#fff;border:0;border-radius:14px;padding:16px 30px;cursor:pointer;background:linear-gradient(135deg,#7b5cff,#5a38f0);box-shadow:0 10px 40px #6d4aff66,inset 0 1px #ffffff40;transition:transform .15s,box-shadow .15s}
 .cta:hover{transform:translateY(-2px);box-shadow:0 14px 48px #6d4aff99,inset 0 1px #ffffff40}
-a.cta{text-decoration:none}.alt{margin-top:6px;font-size:14px}.alt a{color:#8d72ff}
+a.cta{text-decoration:none}.plats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;max-width:780px;margin:30px auto 0}.plats a{display:block;text-decoration:none;color:#e9ebf3;background:#151824;border:1px solid #252a3a;border-radius:14px;padding:14px 16px;text-align:left;transition:border-color .15s,transform .15s}.plats a:hover{border-color:#6d4aff;transform:translateY(-2px)}.plats b{display:block;font-size:16px}.plats span{color:#98a0b5;font-size:13px}.alt{margin-top:6px;font-size:14px}.alt a{color:#8d72ff}
 .cta svg{width:20px;height:20px}
 .meta{margin-top:14px;color:var(--mut);font-size:14px}#msg{min-height:24px;margin-top:8px;color:var(--cy);font-size:15px}
 .shot{max-width:980px;margin:36px auto 0;padding:0 24px}
@@ -59,7 +59,13 @@ footer{text-align:center;color:#6a7188;font-size:13px;padding:60px 24px 48px}
   <p class="lead">Build shapes, cut them in two, flatten them and render a picture. A simple window made for beginners.</p>
   <a class="cta" id="dl" href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>Download for Windows</a>
   <div class="meta">Windows 10/11 · 64-bit · 14 MB installer</div>
-  <div class="alt">Also for <a href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-macos-apple-silicon.dmg">Mac (Apple Silicon)</a> · <a href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-macos-intel.dmg">Mac (Intel)</a> · <a href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-linux-x86_64.tar.gz">Linux</a> · <a href="https://github.com/aarav123453/meshwick/releases/latest">All downloads</a></div>
+  <div class="plats">
+    <a href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-Setup.exe"><b>Windows</b><span>10 / 11 · installer</span></a>
+    <a href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-macos-apple-silicon.dmg"><b>Mac</b><span>Apple Silicon (M1+)</span></a>
+    <a href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-macos-intel.dmg"><b>Mac</b><span>Intel</span></a>
+    <a href="https://github.com/aarav123453/meshwick/releases/latest/download/Meshwick-linux-x86_64.tar.gz"><b>Linux</b><span>64-bit · .tar.gz</span></a>
+  </div>
+  <div class="alt"><a href="https://github.com/aarav123453/meshwick/releases/latest">All downloads and release notes</a></div>
 </header>
 <div class="shot"><div class="win"><div class="bar"><i></i><i></i><i></i></div><img src="preview.png" alt="Meshwick showing a doughnut, a flattened disc and a cube cut in two"></div></div>
 <section id="features">
@@ -92,4 +98,9 @@ footer{text-align:center;color:#6a7188;font-size:13px;padding:60px 24px 48px}
   </div>
 </section>
 <footer>Meshwick 0.1 · <a href="https://github.com/aarav123453/meshwick/releases/latest" style="color:inherit">Downloads</a></footer>
+<script>
+(function(){var u=navigator.userAgent,b=document.getElementById('dl'),m=document.querySelector('.meta'),r='https://github.com/aarav123453/meshwick/releases/latest/download/';
+if(/Mac/.test(u)&&!/iPhone|iPad/.test(u)){b.href=r+'Meshwick-macos-apple-silicon.dmg';b.lastChild.textContent='Download for Mac';m.textContent='Apple Silicon build shown. Intel Mac? Pick Intel below.'}
+else if(/Linux/.test(u)&&!/Android/.test(u)){b.href=r+'Meshwick-linux-x86_64.tar.gz';b.lastChild.textContent='Download for Linux';m.textContent='64-bit Linux · unpack and run install.sh'}})();
+</script>
 </body></html>
